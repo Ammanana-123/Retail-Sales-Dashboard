@@ -22,6 +22,9 @@ This project is an interactive Power BI dashboard created using the Superstore S
 - Sales by Segment
 - Sales Trend by Year
 - Interactive Region Filter
+- ## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
 
 ## Key Insights
 - Technology category has the highest sales.
